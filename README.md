@@ -54,6 +54,25 @@ flowchart LR
 | **WorkBuddy 网关** | 8787 | 把 WorkBuddy / CodeBuddy 订阅额度转成 API。解决了 11128 渠道校验 → [`docs/workbuddy.md`](docs/workbuddy.md) |
 | **WorkBuddy 国际版** | 8788 | 同一套网关的第二个实例，后端指向国际站、用另一批账号 → [`docs/workbuddy.md`](docs/workbuddy.md#国际版单开一个实例两套额度都用上) |
 | **用量面板** | 8899 | 一个页面看各网关的积分、签到、请求来源、各来源消耗 → [`docs/dashboard.md`](docs/dashboard.md) |
+| **Rust 前置（可选）** | 8787 / 8791 | 每个网关一个独立面板 + 按 API key 鉴权与用量统计；不改上游协议层 → [`rust/front/README.md`](rust/front/README.md) |
+
+### Rust 前置：每个网关一个面板，按 key 记账
+
+`rust/front` 是 axum 写的单二进制，用两份配置跑在两个网关前面，替代「一个聚合面板」：
+
+- **各自独立**：每个实例有自己的 SQLite key 库、自己的面板（密码登录）、自己的用量
+- **key 管理**：创建 / 停用 / 删除；明文只在创建时显示一次，服务端只存 SHA-256
+- **按 key 看用量**：24h / 7d / 累计的请求数与 tokens，以及最近请求明细（模型、状态、是否流式、耗时）
+- **转发**：`/v1/*` 原样透传（含 SSE 流式，尾包 `usage` 会记进该 key）
+- 空闲 RSS 1–2 MB/实例；同功能的 Python 聚合面板是 43 MB
+
+端口关系：Rust 前置占 `10.1.1.5:8787` / `:8791`，上游 Python 网关退到 `127.0.0.1` 同端口。
+公网经 Caddy + frp：`/ai/wb/*` → 8787，`/ai/trae/*` → 8791。
+
+往纯 Rust 迁移（可选）：本项目用 [rust-anything](https://github.com/erkamyaman/rust-anything)
+先 `app record` 录下网关的 HTTP 行为，再 `app front-door` 生成 Rust 入口（未迁移的路由回落到原实现），
+之后用 `app wire` 一个单元一个单元搬，`app replay` 必须保持 100%。协议适配层（账号池、
+cookie 刷新、AES 信封、设备指纹）仍留在上游 Python 里。
 
 另外两个旁挂服务（可选）：
 
@@ -118,6 +137,9 @@ docs/
 │   └── channel_guard.py        新增文件（11128 渠道校验对抗）
 ├── dashboard/
 │   └── app.py                  用量面板（单文件 FastAPI，HTML 内联）
+├── rust/front/                 Rust 前置（axum）：每个网关独立面板 + 按 key 记账
+│   ├── src/{main,db,panel}.rs
+│   └── deploy/*.service        systemd 用户单元（wb 8787 / trae 8791）
 ├── docker/
 │   ├── workbuddy.Dockerfile
 │   ├── dashboard.Dockerfile

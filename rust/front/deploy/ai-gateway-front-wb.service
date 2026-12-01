@@ -1,0 +1,23 @@
+[Unit]
+Description=WorkBuddy gateway front (8787): key auth, usage, panel
+After=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+EnvironmentFile=/srv/ai-gateways/front-wb/env
+WorkingDirectory=/srv/ai-gateways/portal-rs
+ExecStartPre=/usr/local/sbin/wait-for-easytier.sh 90
+ExecStart=/srv/ai-gateways/portal-rs/target/release/ai-gateway-portal
+Restart=always
+RestartSec=10
+MemoryHigh=64M
+MemoryMax=128M
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/srv/ai-gateways/front-wb
+
+[Install]
+WantedBy=default.target

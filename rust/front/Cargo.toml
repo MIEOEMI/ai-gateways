@@ -1,0 +1,29 @@
+[package]
+name = "ai-gateway-portal"
+version = "0.1.0"
+edition = "2021"
+description = "Per-API-key gateway for the WorkBuddy/Trae reverse proxies: auth, usage accounting, admin panel"
+license = "MIT"
+
+[dependencies]
+axum = "0.8"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "signal"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "stream", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_urlencoded = "0.7"
+rusqlite = { version = "0.37", features = ["bundled"] }
+sha2 = "0.10"
+hmac = "0.12"
+hex = "0.4"
+rand = "0.8"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+futures-util = "0.3"
+async-stream = "0.3"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
