@@ -1,0 +1,612 @@
+{"fn": "is_deepseek_model", "args": [{"a": "b"}], "ok": false, "post": true}
+{"fn": "is_deepseek_model", "args": [[]], "ok": false, "post": true}
+{"fn": "is_deepseek_model", "args": [0], "ok": false, "post": true}
+{"fn": "is_deepseek_model", "args": [["a", 1]], "ok": false, "post": true}
+{"fn": "is_deepseek_model", "args": ["x"], "ok": false, "post": true}
+{"fn": "is_deepseek_model", "args": [{}], "ok": false, "post": true}
+{"fn": "is_deepseek_model", "args": [true], "ok": false, "post": true}
+{"fn": "is_deepseek_model", "args": [{"a": {"b": "c"}}], "ok": false, "post": true}
+{"fn": "is_deepseek_model", "args": [null], "ok": false, "post": true}
+{"fn": "is_deepseek_model", "args": [{"zebra": 1, "apple": 2, "10": 3, "2": 4, "é": 5, "Apple": 6}], "ok": false, "post": true}
+{"fn": "is_deepseek_model", "args": [{"n": 9007199254740993, "f": 1e+21, "t": 0.1, "neg": -7}], "ok": false, "post": true}
+{"fn": "is_deepseek_model", "args": [[3, 1, 2]], "ok": false, "post": true}
+{"fn": "inject_thinking", "args": [null], "ok": null, "post": true}
+{"fn": "inject_thinking", "args": [{}], "ok": {}, "post": true}
+{"fn": "inject_thinking", "args": [{"home": {"a": {"b": "c"}}, "😀": "x"}], "ok": {"home": {"a": {"b": "c"}}, "😀": "x"}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": ["a", 1]}], "ok": {"nav": ["a", 1]}, "post": true}
+{"fn": "inject_thinking", "args": [{"10": 0, "😀": 0}], "ok": {"10": 0, "😀": 0}, "post": true}
+{"fn": "inject_thinking", "args": [{"😀": [], "home": {"a": "b"}, "10": []}], "ok": {"😀": [], "home": {"a": "b"}, "10": []}, "post": true}
+{"fn": "inject_thinking", "args": ["x"], "ok": "x", "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": {}}], "ok": {"ünï": {}}, "post": true}
+{"fn": "inject_thinking", "args": [{"2": "x", "title": true, "a.b": "x"}], "ok": {"2": "x", "title": true, "a.b": "x"}, "post": true}
+{"fn": "inject_thinking", "args": [{"a": {"a": {"b": "c"}}, "a.b": {"a": {"b": "c"}}, "b": {"a": "b"}}], "ok": {"a": {"a": {"b": "c"}}, "a.b": {"a": {"b": "c"}}, "b": {"a": "b"}}, "post": true}
+{"fn": "inject_thinking", "args": [["a", 1]], "ok": ["a", 1], "post": true}
+{"fn": "inject_thinking", "args": [{"a": {"b": "c"}}], "ok": {"a": {"b": "c"}}, "post": true}
+{"fn": "inject_thinking", "args": [{"b": 0}], "ok": {"b": 0}, "post": true}
+{"fn": "inject_thinking", "args": [[]], "ok": [], "post": true}
+{"fn": "inject_thinking", "args": [{"😀": 0, "10": true, "nav": "x"}], "ok": {"😀": 0, "10": true, "nav": "x"}, "post": true}
+{"fn": "inject_thinking", "args": [{"10": "x", "ünï": ["a", 1], "b": {}}], "ok": {"10": "x", "ünï": ["a", 1], "b": {}}, "post": true}
+{"fn": "inject_thinking", "args": [{"home": ["a", 1], "2": {"a": {"b": "c"}}}], "ok": {"home": ["a", 1], "2": {"a": {"b": "c"}}}, "post": true}
+{"fn": "inject_thinking", "args": [{"a.b": {}}], "ok": {"a.b": {}}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": {}, "10": ["a", 1]}], "ok": {"ünï": {}, "10": ["a", 1]}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": 0, "home": ["a", 1], "😀": null}], "ok": {"ünï": 0, "home": ["a", 1], "😀": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"2": 0, "a": [], "a.b": ["a", 1]}], "ok": {"2": 0, "a": [], "a.b": ["a", 1]}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": {}, "b": true, "😀": ["a", 1]}], "ok": {"nav": {}, "b": true, "😀": ["a", 1]}, "post": true}
+{"fn": "inject_thinking", "args": [{"b": {"a": "b"}, "2": ["a", 1]}], "ok": {"b": {"a": "b"}, "2": ["a", 1]}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": {"a": "b"}}], "ok": {"nav": {"a": "b"}}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": {"a": "b"}, "ünï": []}], "ok": {"nav": {"a": "b"}, "ünï": []}, "post": true}
+{"fn": "inject_thinking", "args": [{"b": ["a", 1]}], "ok": {"b": ["a", 1]}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": 0, "title": {"a": {"b": "c"}}, "a.b": []}], "ok": {"ünï": 0, "title": {"a": {"b": "c"}}, "a.b": []}, "post": true}
+{"fn": "inject_thinking", "args": [0], "ok": 0, "post": true}
+{"fn": "inject_thinking", "args": [{"a.b": "x"}], "ok": {"a.b": "x"}, "post": true}
+{"fn": "inject_thinking", "args": [{"2": null}], "ok": {"2": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"title": 0, "ünï": null}], "ok": {"title": 0, "ünï": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"home": 0, "nav": ["a", 1], "a.b": []}], "ok": {"home": 0, "nav": ["a", 1], "a.b": []}, "post": true}
+{"fn": "inject_thinking", "args": [{"😀": {}, "a": {}, "home": ["a", 1]}], "ok": {"😀": {}, "a": {}, "home": ["a", 1]}, "post": true}
+{"fn": "inject_thinking", "args": [{"10": true, "nav": null, "ünï": ["a", 1]}], "ok": {"10": true, "nav": null, "ünï": ["a", 1]}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": "x", "nav": "x"}], "ok": {"ünï": "x", "nav": "x"}, "post": true}
+{"fn": "inject_thinking", "args": [{"b": 0, "😀": {"a": {"b": "c"}}}], "ok": {"b": 0, "😀": {"a": {"b": "c"}}}, "post": true}
+{"fn": "inject_thinking", "args": [{"a": null, "2": [], "title": []}], "ok": {"a": null, "2": [], "title": []}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": ["a", 1], "home": "x"}], "ok": {"ünï": ["a", 1], "home": "x"}, "post": true}
+{"fn": "inject_thinking", "args": [{"title": {"a": "b"}, "b": ["a", 1]}], "ok": {"title": {"a": "b"}, "b": ["a", 1]}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": [], "title": {"a": "b"}, "2": null}], "ok": {"ünï": [], "title": {"a": "b"}, "2": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": []}], "ok": {"ünï": []}, "post": true}
+{"fn": "inject_thinking", "args": [{"title": {"a": {"b": "c"}}}], "ok": {"title": {"a": {"b": "c"}}}, "post": true}
+{"fn": "inject_thinking", "args": [{"2": "x", "10": {"a": "b"}, "home": null}], "ok": {"2": "x", "10": {"a": "b"}, "home": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"title": {"a": {"b": "c"}}, "nav": null, "ünï": true}], "ok": {"title": {"a": {"b": "c"}}, "nav": null, "ünï": true}, "post": true}
+{"fn": "inject_thinking", "args": [{"😀": {}, "ünï": ["a", 1]}], "ok": {"😀": {}, "ünï": ["a", 1]}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": 0, "nav": {"a": "b"}}], "ok": {"ünï": 0, "nav": {"a": "b"}}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": {"a": "b"}, "10": {}}], "ok": {"ünï": {"a": "b"}, "10": {}}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": true}], "ok": {"nav": true}, "post": true}
+{"fn": "inject_thinking", "args": [{"b": ["a", 1], "a": {"a": "b"}, "😀": {}}], "ok": {"b": ["a", 1], "a": {"a": "b"}, "😀": {}}, "post": true}
+{"fn": "inject_thinking", "args": [{"2": []}], "ok": {"2": []}, "post": true}
+{"fn": "inject_thinking", "args": [{"b": {"a": "b"}, "10": {"a": "b"}, "home": {}}], "ok": {"b": {"a": "b"}, "10": {"a": "b"}, "home": {}}, "post": true}
+{"fn": "inject_thinking", "args": [{"😀": null, "a": null}], "ok": {"😀": null, "a": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"2": {}, "😀": "x"}], "ok": {"2": {}, "😀": "x"}, "post": true}
+{"fn": "inject_thinking", "args": [{"a": {}, "b": true}], "ok": {"a": {}, "b": true}, "post": true}
+{"fn": "inject_thinking", "args": [{"b": 0, "2": {"a": "b"}, "title": null}], "ok": {"b": 0, "2": {"a": "b"}, "title": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"b": {"a": {"b": "c"}}, "2": 0, "title": "x"}], "ok": {"b": {"a": {"b": "c"}}, "2": 0, "title": "x"}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": {}}], "ok": {"nav": {}}, "post": true}
+{"fn": "inject_thinking", "args": [{"home": [], "a": true}], "ok": {"home": [], "a": true}, "post": true}
+{"fn": "inject_thinking", "args": [{"😀": null}], "ok": {"😀": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"b": {}}], "ok": {"b": {}}, "post": true}
+{"fn": "inject_thinking", "args": [{"a.b": []}], "ok": {"a.b": []}, "post": true}
+{"fn": "inject_thinking", "args": [{"😀": [], "title": true, "nav": true}], "ok": {"😀": [], "title": true, "nav": true}, "post": true}
+{"fn": "inject_thinking", "args": [{"b": true, "home": {"a": {"b": "c"}}}], "ok": {"b": true, "home": {"a": {"b": "c"}}}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": {"a": {"b": "c"}}, "home": {}}], "ok": {"ünï": {"a": {"b": "c"}}, "home": {}}, "post": true}
+{"fn": "inject_thinking", "args": [{"😀": {}, "ünï": {}, "a": {"a": {"b": "c"}}}], "ok": {"😀": {}, "ünï": {}, "a": {"a": {"b": "c"}}}, "post": true}
+{"fn": "inject_thinking", "args": [{"a": null, "b": [], "title": ["a", 1]}], "ok": {"a": null, "b": [], "title": ["a", 1]}, "post": true}
+{"fn": "inject_thinking", "args": [{"a": []}], "ok": {"a": []}, "post": true}
+{"fn": "inject_thinking", "args": [{"b": null, "a.b": {}}], "ok": {"b": null, "a.b": {}}, "post": true}
+{"fn": "inject_thinking", "args": [{"😀": true, "home": []}], "ok": {"😀": true, "home": []}, "post": true}
+{"fn": "inject_thinking", "args": [{"b": [], "😀": {"a": {"b": "c"}}}], "ok": {"b": [], "😀": {"a": {"b": "c"}}}, "post": true}
+{"fn": "inject_thinking", "args": [{"title": {"a": "b"}, "2": []}], "ok": {"title": {"a": "b"}, "2": []}, "post": true}
+{"fn": "inject_thinking", "args": [{"a.b": {}, "home": {"a": "b"}}], "ok": {"a.b": {}, "home": {"a": "b"}}, "post": true}
+{"fn": "inject_thinking", "args": [{"2": {"a": {"b": "c"}}}], "ok": {"2": {"a": {"b": "c"}}}, "post": true}
+{"fn": "inject_thinking", "args": [{"title": {"a": {"b": "c"}}, "😀": [], "10": 0}], "ok": {"title": {"a": {"b": "c"}}, "😀": [], "10": 0}, "post": true}
+{"fn": "inject_thinking", "args": [{"a.b": ["a", 1], "a": {"a": {"b": "c"}}}], "ok": {"a.b": ["a", 1], "a": {"a": {"b": "c"}}}, "post": true}
+{"fn": "inject_thinking", "args": [{"10": 0}], "ok": {"10": 0}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": null}], "ok": {"nav": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"a.b": true, "home": {"a": "b"}, "ünï": "x"}], "ok": {"a.b": true, "home": {"a": "b"}, "ünï": "x"}, "post": true}
+{"fn": "inject_thinking", "args": [{"a.b": true}], "ok": {"a.b": true}, "post": true}
+{"fn": "inject_thinking", "args": [{"a": {"a": {"b": "c"}}}], "ok": {"a": {"a": {"b": "c"}}}, "post": true}
+{"fn": "inject_thinking", "args": [{"title": null}], "ok": {"title": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"2": [], "home": 0}], "ok": {"2": [], "home": 0}, "post": true}
+{"fn": "inject_thinking", "args": [{"title": {"a": {"b": "c"}}, "nav": [], "a.b": "x"}], "ok": {"title": {"a": {"b": "c"}}, "nav": [], "a.b": "x"}, "post": true}
+{"fn": "inject_thinking", "args": [{"b": {"a": {"b": "c"}}}], "ok": {"b": {"a": {"b": "c"}}}, "post": true}
+{"fn": "inject_thinking", "args": [{"title": true}], "ok": {"title": true}, "post": true}
+{"fn": "inject_thinking", "args": [{"title": [], "10": 0}], "ok": {"title": [], "10": 0}, "post": true}
+{"fn": "inject_thinking", "args": [{"2": {"a": "b"}, "ünï": null}], "ok": {"2": {"a": "b"}, "ünï": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": true}], "ok": {"ünï": true}, "post": true}
+{"fn": "inject_thinking", "args": [{"home": []}], "ok": {"home": []}, "post": true}
+{"fn": "inject_thinking", "args": [{"home": [], "a": {}}], "ok": {"home": [], "a": {}}, "post": true}
+{"fn": "inject_thinking", "args": [{"title": "x", "10": true, "home": true}], "ok": {"title": "x", "10": true, "home": true}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": {}, "10": null}], "ok": {"ünï": {}, "10": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": ["a", 1], "a": null}], "ok": {"nav": ["a", 1], "a": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"home": [], "nav": {}}], "ok": {"home": [], "nav": {}}, "post": true}
+{"fn": "inject_thinking", "args": [{"😀": ["a", 1], "2": {}}], "ok": {"😀": ["a", 1], "2": {}}, "post": true}
+{"fn": "inject_thinking", "args": [{"title": []}], "ok": {"title": []}, "post": true}
+{"fn": "inject_thinking", "args": [{"10": [], "title": null}], "ok": {"10": [], "title": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"10": {"a": "b"}}], "ok": {"10": {"a": "b"}}, "post": true}
+{"fn": "inject_thinking", "args": [{"10": [], "home": true}], "ok": {"10": [], "home": true}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": ["a", 1], "😀": "x"}], "ok": {"ünï": ["a", 1], "😀": "x"}, "post": true}
+{"fn": "inject_thinking", "args": [{"a.b": [], "title": {}, "ünï": ["a", 1]}], "ok": {"a.b": [], "title": {}, "ünï": ["a", 1]}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": [], "10": {"a": "b"}, "home": {}}], "ok": {"nav": [], "10": {"a": "b"}, "home": {}}, "post": true}
+{"fn": "inject_thinking", "args": [{"2": {}, "title": {"a": {"b": "c"}}}], "ok": {"2": {}, "title": {"a": {"b": "c"}}}, "post": true}
+{"fn": "inject_thinking", "args": [true], "ok": true, "post": true}
+{"fn": "inject_thinking", "args": [{"2": {"a": "b"}}], "ok": {"2": {"a": "b"}}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": null, "home": {"a": "b"}}], "ok": {"nav": null, "home": {"a": "b"}}, "post": true}
+{"fn": "inject_thinking", "args": [{"title": ["a", 1], "a.b": true, "nav": true}], "ok": {"title": ["a", 1], "a.b": true, "nav": true}, "post": true}
+{"fn": "inject_thinking", "args": [{"b": [], "ünï": {}, "😀": ["a", 1]}], "ok": {"b": [], "ünï": {}, "😀": ["a", 1]}, "post": true}
+{"fn": "inject_thinking", "args": [{"2": "x", "a": []}], "ok": {"2": "x", "a": []}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": null}], "ok": {"ünï": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"a": true}], "ok": {"a": true}, "post": true}
+{"fn": "inject_thinking", "args": [{"home": {"a": {"b": "c"}}, "title": 0}], "ok": {"home": {"a": {"b": "c"}}, "title": 0}, "post": true}
+{"fn": "inject_thinking", "args": [{"a.b": "x", "home": 0}], "ok": {"a.b": "x", "home": 0}, "post": true}
+{"fn": "inject_thinking", "args": [{"a": [], "ünï": {"a": "b"}}], "ok": {"a": [], "ünï": {"a": "b"}}, "post": true}
+{"fn": "inject_thinking", "args": [{"10": "x"}], "ok": {"10": "x"}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": ["a", 1], "home": {"a": {"b": "c"}}}], "ok": {"nav": ["a", 1], "home": {"a": {"b": "c"}}}, "post": true}
+{"fn": "inject_thinking", "args": [{"😀": null, "nav": null}], "ok": {"😀": null, "nav": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"title": 0, "home": {"a": "b"}}], "ok": {"title": 0, "home": {"a": "b"}}, "post": true}
+{"fn": "inject_thinking", "args": [{"😀": "x", "nav": [], "a.b": {"a": {"b": "c"}}}], "ok": {"😀": "x", "nav": [], "a.b": {"a": {"b": "c"}}}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": ["a", 1], "nav": "x"}], "ok": {"ünï": ["a", 1], "nav": "x"}, "post": true}
+{"fn": "inject_thinking", "args": [{"a": true, "10": []}], "ok": {"a": true, "10": []}, "post": true}
+{"fn": "inject_thinking", "args": [{"a": [], "title": true, "b": "x"}], "ok": {"a": [], "title": true, "b": "x"}, "post": true}
+{"fn": "inject_thinking", "args": [{"a": "b"}], "ok": {"a": "b"}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": {}, "2": "x"}], "ok": {"nav": {}, "2": "x"}, "post": true}
+{"fn": "inject_thinking", "args": [{"10": [], "😀": []}], "ok": {"10": [], "😀": []}, "post": true}
+{"fn": "inject_thinking", "args": [{"a": {"a": {"b": "c"}}, "b": {"a": "b"}}], "ok": {"a": {"a": {"b": "c"}}, "b": {"a": "b"}}, "post": true}
+{"fn": "inject_thinking", "args": [{"home": {"a": "b"}, "2": 0}], "ok": {"home": {"a": "b"}, "2": 0}, "post": true}
+{"fn": "inject_thinking", "args": [{"home": [], "ünï": 0}], "ok": {"home": [], "ünï": 0}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": {"a": "b"}, "ünï": null, "a.b": []}], "ok": {"nav": {"a": "b"}, "ünï": null, "a.b": []}, "post": true}
+{"fn": "inject_thinking", "args": [{"2": "x", "nav": true}], "ok": {"2": "x", "nav": true}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": {"a": {"b": "c"}}}], "ok": {"ünï": {"a": {"b": "c"}}}, "post": true}
+{"fn": "inject_thinking", "args": [{"home": "x", "10": 0}], "ok": {"home": "x", "10": 0}, "post": true}
+{"fn": "inject_thinking", "args": [{"10": 0, "a.b": "x"}], "ok": {"10": 0, "a.b": "x"}, "post": true}
+{"fn": "inject_thinking", "args": [{"b": {"a": "b"}, "home": {"a": {"b": "c"}}}], "ok": {"b": {"a": "b"}, "home": {"a": {"b": "c"}}}, "post": true}
+{"fn": "inject_thinking", "args": [{"a": "x"}], "ok": {"a": "x"}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": "x", "2": ["a", 1], "a.b": ["a", 1]}], "ok": {"nav": "x", "2": ["a", 1], "a.b": ["a", 1]}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": {"a": "b"}, "10": {"a": {"b": "c"}}}], "ok": {"nav": {"a": "b"}, "10": {"a": {"b": "c"}}}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": 0, "a": {"a": {"b": "c"}}, "a.b": true}], "ok": {"ünï": 0, "a": {"a": {"b": "c"}}, "a.b": true}, "post": true}
+{"fn": "inject_thinking", "args": [{"home": "x"}], "ok": {"home": "x"}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": null, "😀": {}}], "ok": {"ünï": null, "😀": {}}, "post": true}
+{"fn": "inject_thinking", "args": [{"b": true, "a": ["a", 1], "home": "x"}], "ok": {"b": true, "a": ["a", 1], "home": "x"}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": {"a": {"b": "c"}}, "10": null, "home": {}}], "ok": {"ünï": {"a": {"b": "c"}}, "10": null, "home": {}}, "post": true}
+{"fn": "inject_thinking", "args": [{"2": 0, "ünï": null, "title": ["a", 1]}], "ok": {"2": 0, "ünï": null, "title": ["a", 1]}, "post": true}
+{"fn": "inject_thinking", "args": [{"title": {"a": {"b": "c"}}, "10": {}}], "ok": {"title": {"a": {"b": "c"}}, "10": {}}, "post": true}
+{"fn": "inject_thinking", "args": [{"a": {"a": "b"}, "title": {"a": "b"}}], "ok": {"a": {"a": "b"}, "title": {"a": "b"}}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": ["a", 1], "nav": ["a", 1]}], "ok": {"ünï": ["a", 1], "nav": ["a", 1]}, "post": true}
+{"fn": "inject_thinking", "args": [{"a.b": {"a": {"b": "c"}}, "home": null}], "ok": {"a.b": {"a": {"b": "c"}}, "home": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": []}], "ok": {"nav": []}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": true, "2": 0, "ünï": {"a": "b"}}], "ok": {"nav": true, "2": 0, "ünï": {"a": "b"}}, "post": true}
+{"fn": "inject_thinking", "args": [{"home": null, "title": ["a", 1]}], "ok": {"home": null, "title": ["a", 1]}, "post": true}
+{"fn": "inject_thinking", "args": [{"10": ["a", 1], "title": {"a": "b"}, "ünï": null}], "ok": {"10": ["a", 1], "title": {"a": "b"}, "ünï": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"home": true, "b": {"a": "b"}}], "ok": {"home": true, "b": {"a": "b"}}, "post": true}
+{"fn": "inject_thinking", "args": [{"home": 0, "ünï": true}], "ok": {"home": 0, "ünï": true}, "post": true}
+{"fn": "inject_thinking", "args": [{"home": ["a", 1], "a.b": "x"}], "ok": {"home": ["a", 1], "a.b": "x"}, "post": true}
+{"fn": "inject_thinking", "args": [{"a.b": {"a": "b"}}], "ok": {"a.b": {"a": "b"}}, "post": true}
+{"fn": "inject_thinking", "args": [{"10": [], "😀": {"a": "b"}}], "ok": {"10": [], "😀": {"a": "b"}}, "post": true}
+{"fn": "inject_thinking", "args": [{"title": ["a", 1], "2": true}], "ok": {"title": ["a", 1], "2": true}, "post": true}
+{"fn": "inject_thinking", "args": [{"title": ["a", 1]}], "ok": {"title": ["a", 1]}, "post": true}
+{"fn": "inject_thinking", "args": [{"10": {"a": "b"}, "b": 0}], "ok": {"10": {"a": "b"}, "b": 0}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": "x"}], "ok": {"ünï": "x"}, "post": true}
+{"fn": "inject_thinking", "args": [{"10": null}], "ok": {"10": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": {"a": "b"}, "2": {"a": {"b": "c"}}, "a": {"a": {"b": "c"}}}], "ok": {"nav": {"a": "b"}, "2": {"a": {"b": "c"}}, "a": {"a": {"b": "c"}}}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": true, "title": []}], "ok": {"nav": true, "title": []}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": {"a": {"b": "c"}}, "title": {"a": "b"}}], "ok": {"nav": {"a": {"b": "c"}}, "title": {"a": "b"}}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": [], "title": "x"}], "ok": {"ünï": [], "title": "x"}, "post": true}
+{"fn": "inject_thinking", "args": [{"b": "x", "home": []}], "ok": {"b": "x", "home": []}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": ["a", 1], "b": null}], "ok": {"ünï": ["a", 1], "b": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": null, "title": {}}], "ok": {"nav": null, "title": {}}, "post": true}
+{"fn": "inject_thinking", "args": [{"a": {"a": "b"}, "10": []}], "ok": {"a": {"a": "b"}, "10": []}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": "x", "2": {"a": {"b": "c"}}, "10": {}}], "ok": {"nav": "x", "2": {"a": {"b": "c"}}, "10": {}}, "post": true}
+{"fn": "inject_thinking", "args": [{"10": 0, "ünï": {}}], "ok": {"10": 0, "ünï": {}}, "post": true}
+{"fn": "inject_thinking", "args": [{"😀": [], "10": null}], "ok": {"😀": [], "10": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": "x"}], "ok": {"nav": "x"}, "post": true}
+{"fn": "inject_thinking", "args": [{"b": {}, "2": 0}], "ok": {"b": {}, "2": 0}, "post": true}
+{"fn": "inject_thinking", "args": [{"b": 0, "a": 0}], "ok": {"b": 0, "a": 0}, "post": true}
+{"fn": "inject_thinking", "args": [{"😀": "x", "b": true}], "ok": {"😀": "x", "b": true}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": {"a": "b"}, "b": ["a", 1]}], "ok": {"nav": {"a": "b"}, "b": ["a", 1]}, "post": true}
+{"fn": "inject_thinking", "args": [{"😀": "x", "a.b": null}], "ok": {"😀": "x", "a.b": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"a": {}, "2": {"a": "b"}}], "ok": {"a": {}, "2": {"a": "b"}}, "post": true}
+{"fn": "inject_thinking", "args": [{"b": true, "2": "x", "ünï": ["a", 1]}], "ok": {"b": true, "2": "x", "ünï": ["a", 1]}, "post": true}
+{"fn": "inject_thinking", "args": [{"10": 0, "😀": true}], "ok": {"10": 0, "😀": true}, "post": true}
+{"fn": "inject_thinking", "args": [{"😀": {}, "10": ["a", 1], "b": null}], "ok": {"😀": {}, "10": ["a", 1], "b": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"a": null}], "ok": {"a": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": ["a", 1]}], "ok": {"ünï": ["a", 1]}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": {"a": {"b": "c"}}}], "ok": {"nav": {"a": {"b": "c"}}}, "post": true}
+{"fn": "inject_thinking", "args": [{"b": {"a": "b"}, "home": 0}], "ok": {"b": {"a": "b"}, "home": 0}, "post": true}
+{"fn": "inject_thinking", "args": [{"title": {}, "home": {"a": "b"}}], "ok": {"title": {}, "home": {"a": "b"}}, "post": true}
+{"fn": "inject_thinking", "args": [{"nav": "x", "a.b": null}], "ok": {"nav": "x", "a.b": null}, "post": true}
+{"fn": "inject_thinking", "args": [{"home": 0, "ünï": 0, "😀": ["a", 1]}], "ok": {"home": 0, "ünï": 0, "😀": ["a", 1]}, "post": true}
+{"fn": "inject_thinking", "args": [{"10": [], "a": {"a": "b"}}], "ok": {"10": [], "a": {"a": "b"}}, "post": true}
+{"fn": "inject_thinking", "args": [{"ünï": "x", "10": {"a": {"b": "c"}}, "a.b": {}}], "ok": {"ünï": "x", "10": {"a": {"b": "c"}}, "a.b": {}}, "post": true}
+{"fn": "inject_thinking", "args": [{"😀": {}, "10": {}, "nav": 0}], "ok": {"😀": {}, "10": {}, "nav": 0}, "post": true}
+{"fn": "inject_thinking", "args": [{"10": {"a": "b"}, "2": true}], "ok": {"10": {"a": "b"}, "2": true}, "post": true}
+{"fn": "inject_thinking", "args": [{"10": {}}], "ok": {"10": {}}, "post": true}
+{"fn": "inject_thinking", "args": [{"home": null, "10": [], "b": {"a": {"b": "c"}}}], "ok": {"home": null, "10": [], "b": {"a": {"b": "c"}}}, "post": true}
+{"fn": "inject_thinking", "args": [{"a.b": null, "nav": {"a": {"b": "c"}}, "home": true}], "ok": {"a.b": null, "nav": {"a": {"b": "c"}}, "home": true}, "post": true}
+{"fn": "inject_thinking", "args": [{"a": true, "title": 0, "ünï": {"a": {"b": "c"}}}], "ok": {"a": true, "title": 0, "ünï": {"a": {"b": "c"}}}, "post": true}
+{"fn": "inject_thinking", "args": [{"😀": {}}], "ok": {"😀": {}}, "post": true}
+{"fn": "inject_thinking", "args": [{"10": 0, "ünï": 0}], "ok": {"10": 0, "ünï": 0}, "post": true}
+{"fn": "inject_thinking", "args": [{"a": {}, "title": "x"}], "ok": {"a": {}, "title": "x"}, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"b": ["a", 1], "😀": [], "title": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [true], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": "x", "a.b": [], "10": true}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a.b": {"a": {"b": "c"}}, "b": "x"}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"home": {"a": {"b": "c"}}, "ünï": {"a": {"b": "c"}}, "10": ["a", 1]}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"b": "x", "title": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a": {"b": "c"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"home": null}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a": "b"}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"2": "x", "title": ["a", 1]}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"home": ["a", 1]}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": ["x"], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"nav": {"a": {"b": "c"}}, "home": ["a", 1]}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"😀": [], "a": {"a": {"b": "c"}}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": true, "2": 0, "a.b": null}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a.b": null}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"2": null}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"ünï": null, "😀": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": [], "home": true}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a.b": {}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [["a", 1]], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"😀": {"a": {"b": "c"}}, "ünï": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a.b": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a": [], "home": null}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"home": {}, "2": {"a": {"b": "c"}}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"10": true}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"nav": "x"}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"10": [], "a.b": "x", "😀": true}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"ünï": null, "b": {"a": {"b": "c"}}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"10": {"a": {"b": "c"}}, "2": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"home": {"a": {"b": "c"}}, "10": true}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": null, "a.b": "x"}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": 0, "b": true, "a.b": 0}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"home": 0}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"ünï": true, "b": ["a", 1]}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": ["a", 1], "home": ["a", 1]}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"ünï": true}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a.b": 0}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"2": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": "x", "10": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"home": {"a": {"b": "c"}}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"😀": {"a": "b"}, "a.b": [], "a": ["a", 1]}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a.b": "x"}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a": 0}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a": {"a": "b"}, "10": {}, "a.b": "x"}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"😀": [], "ünï": {}, "b": {"a": {"b": "c"}}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"10": [], "ünï": {}, "home": ["a", 1]}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [[]], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"😀": {"a": {"b": "c"}}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": [], "nav": null}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a": 0, "10": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"2": true, "a.b": {"a": {"b": "c"}}, "title": true}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"ünï": [], "home": null}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a.b": null, "a": {"a": {"b": "c"}}, "10": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"10": "x", "title": {}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"home": [], "a": true}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"😀": {"a": "b"}, "nav": true}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": null, "10": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [0], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a": true}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"nav": {"a": {"b": "c"}}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a.b": true}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"2": {}, "a": {"a": {"b": "c"}}, "title": null}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"2": true}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": {"a": "b"}, "2": ["a", 1], "nav": "x"}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"10": 0}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [null], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"10": "x"}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a": ["a", 1], "nav": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"2": null, "b": null}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"😀": {"a": {"b": "c"}}, "a.b": 0}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"nav": {"a": {"b": "c"}}, "😀": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": [], "b": null, "ünï": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"2": {}, "a.b": {"a": {"b": "c"}}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"nav": true, "10": "x", "b": 0}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"nav": ["a", 1], "2": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"b": [], "a.b": {}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"2": null, "b": ["a", 1]}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"10": {}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"2": ["a", 1], "a": {"a": {"b": "c"}}, "nav": 0}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": {"a": {"b": "c"}}, "2": 0}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"10": {}, "2": {}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"b": {}, "home": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"ünï": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"home": {"a": "b"}, "2": {"a": {"b": "c"}}, "a.b": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"2": "x"}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"2": null, "b": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a": "x"}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"10": ["a", 1], "2": "x"}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"home": {"a": {"b": "c"}}, "title": true}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a.b": {}, "title": null}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"ünï": 0, "😀": ["a", 1], "title": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"nav": 0, "b": {"a": {"b": "c"}}, "title": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"b": {}, "a": {"a": {"b": "c"}}, "a.b": true}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"😀": null, "b": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"10": true, "nav": true}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"2": {"a": {"b": "c"}}, "nav": true, "title": {}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"home": [], "ünï": {"a": {"b": "c"}}, "2": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"b": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"b": 0, "ünï": {}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a.b": ["a", 1], "title": 0, "nav": {"a": {"b": "c"}}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"ünï": "x", "2": ["a", 1], "😀": true}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a": null, "ünï": {}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"ünï": ["a", 1], "2": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a": null}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a.b": null, "title": "x", "😀": {"a": {"b": "c"}}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"10": [], "nav": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"b": ["a", 1], "nav": {"a": {"b": "c"}}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"ünï": ["a", 1], "home": {"a": {"b": "c"}}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"ünï": [], "title": 0}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"ünï": "x", "b": true, "home": {"a": {"b": "c"}}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": {"a": {"b": "c"}}, "home": null, "b": {}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"ünï": "x", "10": 0}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a.b": null, "title": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"😀": true}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": 0, "ünï": {"a": {"b": "c"}}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"10": true, "a.b": null, "home": 0}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"😀": true, "10": 0, "a.b": null}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": {}, "ünï": ["a", 1]}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": ["a", 1], "home": [], "10": 0}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"10": null, "a": "x"}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"home": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a.b": "x", "a": {"a": {"b": "c"}}, "2": "x"}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"home": [], "a": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"10": {"a": {"b": "c"}}, "a.b": 0, "😀": true}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"b": ["a", 1], "home": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a": {}, "b": 0}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a": {"a": "b"}, "10": {}, "b": {}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"😀": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a": {}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"b": {"a": "b"}, "ünï": 0, "a.b": {}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"2": {}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": {}, "a.b": 0}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"😀": {}, "a.b": ["a", 1]}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"😀": {}, "10": {"a": {"b": "c"}}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"nav": ["a", 1], "a.b": 0}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"nav": {"a": "b"}, "10": {"a": {"b": "c"}}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"2": {"a": "b"}, "home": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"b": ["a", 1], "a": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"2": null, "😀": true}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"nav": "x", "😀": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"ünï": ["a", 1], "😀": null}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"nav": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": {"a": {"b": "c"}}, "2": 0, "ünï": {"a": {"b": "c"}}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"2": 0, "b": true}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a": {}, "b": true}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"ünï": 0}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"ünï": {"a": {"b": "c"}}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"10": {}, "home": ["a", 1]}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"nav": null, "title": "x"}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": 0, "😀": {}, "a": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"2": {}, "10": 0}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"😀": {"a": "b"}, "home": {}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": 0, "10": ["a", 1]}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": 0, "home": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"b": {}, "a": "x"}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": "x"}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"2": {}, "b": null, "a": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a.b": true, "title": {}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"nav": 0}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"home": null, "b": ["a", 1]}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"nav": {"a": "b"}, "ünï": {"a": "b"}, "2": ["a", 1]}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"b": "x", "ünï": {}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": {}, "b": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"😀": ["a", 1]}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"😀": {"a": {"b": "c"}}, "a": {}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"nav": [], "ünï": ["a", 1], "a.b": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"b": ["a", 1]}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"😀": null}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"😀": ["a", 1], "ünï": 0, "nav": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": true, "😀": null, "b": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"nav": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"nav": ["a", 1]}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"b": null, "a": {"a": "b"}, "nav": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": {}, "ünï": 0}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": {}, "a": {"a": {"b": "c"}}, "home": true}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"home": 0, "nav": 0, "2": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"😀": "x"}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a.b": "x", "a": ["a", 1]}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"2": "x", "a.b": null, "title": ["a", 1]}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"nav": {"a": "b"}, "a": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"b": true, "a.b": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"10": {}, "home": "x"}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": {"a": "b"}, "home": {}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a.b": ["a", 1]}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"2": true, "a": {"a": {"b": "c"}}, "title": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": null, "nav": ["a", 1]}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a": null, "b": true, "ünï": ["a", 1]}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"a": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": ["a", 1], "a": 0, "2": true}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"😀": "x", "a.b": true, "a": {"a": "b"}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"ünï": ["a", 1], "b": {"a": {"b": "c"}}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"title": 0, "b": 0}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"😀": "x", "b": {"a": "b"}, "title": "x"}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"home": []}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"2": 0, "home": {"a": {"b": "c"}}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"ünï": {"a": {"b": "c"}}, "a": ["a", 1], "title": {}}], "ok": false, "post": true}
+{"fn": "is_thinking_enabled", "args": [{"2": {"a": "b"}, "nav": {}}], "ok": false, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"10": 0, "title": {"a": {"b": "c"}}, "😀": []}], "ok": {"10": 0, "title": {"a": {"b": "c"}}, "😀": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{}], "ok": {}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"home": {"a": {"b": "c"}}}], "ok": {"home": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": true, "10": "x", "😀": []}], "ok": {"a": true, "10": "x", "😀": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a.b": true, "nav": 0, "ünï": true}], "ok": {"a.b": true, "nav": 0, "ünï": true}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"home": null, "2": ["a", 1]}], "ok": {"home": null, "2": ["a", 1]}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [true], "ok": true, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"2": ["a", 1], "b": true, "😀": null}], "ok": {"2": ["a", 1], "b": true, "😀": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"ünï": true, "10": true}], "ok": {"ünï": true, "10": true}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"b": ["a", 1], "2": "x"}], "ok": {"b": ["a", 1], "2": "x"}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"10": [], "nav": "x"}], "ok": {"10": [], "nav": "x"}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": {"a": "b"}}], "ok": {"a": {"a": "b"}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"2": ["a", 1]}], "ok": {"2": ["a", 1]}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"nav": {}}], "ok": {"nav": {}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"title": {"a": {"b": "c"}}}], "ok": {"title": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"nav": [], "home": {}, "title": {}}], "ok": {"nav": [], "home": {}, "title": {}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a.b": 0}], "ok": {"a.b": 0}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"😀": {"a": {"b": "c"}}, "a.b": "x"}], "ok": {"😀": {"a": {"b": "c"}}, "a.b": "x"}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"title": {}, "a": [], "10": "x"}], "ok": {"title": {}, "a": [], "10": "x"}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": {"b": "c"}}], "ok": {"a": {"b": "c"}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": true, "nav": {"a": {"b": "c"}}, "ünï": []}], "ok": {"a": true, "nav": {"a": {"b": "c"}}, "ünï": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"2": {"a": {"b": "c"}}}], "ok": {"2": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a.b": []}], "ok": {"a.b": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": ["a", 1]}], "ok": {"a": ["a", 1]}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": "b"}], "ok": {"a": "b"}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"😀": {"a": "b"}}], "ok": {"😀": {"a": "b"}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": 0}], "ok": {"a": 0}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [[]], "ok": [], "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"ünï": 0}], "ok": {"ünï": 0}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": 0, "nav": null}], "ok": {"a": 0, "nav": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"😀": {"a": "b"}, "10": []}], "ok": {"😀": {"a": "b"}, "10": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"title": ["a", 1], "😀": {"a": "b"}}], "ok": {"title": ["a", 1], "😀": {"a": "b"}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"ünï": {"a": {"b": "c"}}}], "ok": {"ünï": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"😀": {"a": {"b": "c"}}}], "ok": {"😀": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"home": {}, "2": null}], "ok": {"home": {}, "2": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": true, "10": true}], "ok": {"a": true, "10": true}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"home": {}, "b": ["a", 1], "2": "x"}], "ok": {"home": {}, "b": ["a", 1], "2": "x"}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"😀": true, "b": null, "10": {}}], "ok": {"😀": true, "b": null, "10": {}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"home": null, "a.b": "x"}], "ok": {"home": null, "a.b": "x"}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"2": "x", "b": 0, "a": 0}], "ok": {"2": "x", "b": 0, "a": 0}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"😀": {}, "a": null, "ünï": ["a", 1]}], "ok": {"😀": {}, "a": null, "ünï": ["a", 1]}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"10": {"a": {"b": "c"}}}], "ok": {"10": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a.b": [], "2": {}}], "ok": {"a.b": [], "2": {}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a.b": {}}], "ok": {"a.b": {}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"😀": ["a", 1]}], "ok": {"😀": ["a", 1]}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"title": {}}], "ok": {"title": {}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"2": ["a", 1], "home": true, "a": "x"}], "ok": {"2": ["a", 1], "home": true, "a": "x"}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"b": 0, "10": {}}], "ok": {"b": 0, "10": {}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"b": {"a": "b"}, "title": []}], "ok": {"b": {"a": "b"}, "title": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"title": null, "a.b": ["a", 1]}], "ok": {"title": null, "a.b": ["a", 1]}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"nav": 0, "b": 0, "2": []}], "ok": {"nav": 0, "b": 0, "2": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"nav": {"a": "b"}}], "ok": {"nav": {"a": "b"}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a.b": {"a": {"b": "c"}}, "title": null}], "ok": {"a.b": {"a": {"b": "c"}}, "title": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": {}}], "ok": {"a": {}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": "x"}], "ok": {"a": "x"}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"10": {"a": {"b": "c"}}, "title": {"a": {"b": "c"}}}], "ok": {"10": {"a": {"b": "c"}}, "title": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"10": "x", "ünï": {"a": {"b": "c"}}}], "ok": {"10": "x", "ünï": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": {"a": {"b": "c"}}, "nav": 0}], "ok": {"a": {"a": {"b": "c"}}, "nav": 0}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"b": []}], "ok": {"b": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"10": true, "b": ["a", 1]}], "ok": {"10": true, "b": ["a", 1]}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"2": null, "home": {}, "a": {"a": {"b": "c"}}}], "ok": {"2": null, "home": {}, "a": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"ünï": {}, "title": {}, "😀": ["a", 1]}], "ok": {"ünï": {}, "title": {}, "😀": ["a", 1]}, "post": true}
+{"fn": "backfill_reasoning_content", "args": ["x"], "ok": "x", "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"10": [], "home": []}], "ok": {"10": [], "home": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"b": ["a", 1]}], "ok": {"b": ["a", 1]}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"ünï": ["a", 1], "title": [], "😀": true}], "ok": {"ünï": ["a", 1], "title": [], "😀": true}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"ünï": "x", "a.b": {"a": "b"}, "title": {}}], "ok": {"ünï": "x", "a.b": {"a": "b"}, "title": {}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"ünï": true}], "ok": {"ünï": true}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"2": 0, "ünï": true}], "ok": {"2": 0, "ünï": true}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"home": {"a": {"b": "c"}}, "😀": "x"}], "ok": {"home": {"a": {"b": "c"}}, "😀": "x"}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a.b": {"a": "b"}}], "ok": {"a.b": {"a": "b"}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a.b": ["a", 1], "😀": {"a": {"b": "c"}}, "home": "x"}], "ok": {"a.b": ["a", 1], "😀": {"a": {"b": "c"}}, "home": "x"}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"home": 0}], "ok": {"home": 0}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"10": {}, "a": true}], "ok": {"10": {}, "a": true}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"😀": "x", "a": {}}], "ok": {"😀": "x", "a": {}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"home": {"a": "b"}, "2": null}], "ok": {"home": {"a": "b"}, "2": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"10": 0}], "ok": {"10": 0}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a.b": {}, "2": {"a": {"b": "c"}}}], "ok": {"a.b": {}, "2": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a.b": ["a", 1], "nav": ["a", 1]}], "ok": {"a.b": ["a", 1], "nav": ["a", 1]}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"home": [], "a.b": [], "a": []}], "ok": {"home": [], "a.b": [], "a": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"10": true, "nav": true}], "ok": {"10": true, "nav": true}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"nav": {"a": {"b": "c"}}}], "ok": {"nav": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"title": {"a": "b"}, "2": {"a": {"b": "c"}}}], "ok": {"title": {"a": "b"}, "2": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"10": {"a": {"b": "c"}}, "2": 0, "😀": null}], "ok": {"10": {"a": {"b": "c"}}, "2": 0, "😀": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"nav": true, "a": {"a": "b"}, "a.b": null}], "ok": {"nav": true, "a": {"a": "b"}, "a.b": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"home": []}], "ok": {"home": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"10": "x", "nav": 0}], "ok": {"10": "x", "nav": 0}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"ünï": null, "10": {"a": "b"}}], "ok": {"ünï": null, "10": {"a": "b"}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": {}, "a.b": {"a": {"b": "c"}}}], "ok": {"a": {}, "a.b": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"home": 0, "a": {"a": {"b": "c"}}, "10": ["a", 1]}], "ok": {"home": 0, "a": {"a": {"b": "c"}}, "10": ["a", 1]}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a.b": {"a": {"b": "c"}}, "b": true}], "ok": {"a.b": {"a": {"b": "c"}}, "b": true}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"home": 0, "2": ["a", 1], "10": {"a": "b"}}], "ok": {"home": 0, "2": ["a", 1], "10": {"a": "b"}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"😀": 0, "a": ["a", 1], "title": []}], "ok": {"😀": 0, "a": ["a", 1], "title": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a.b": [], "😀": {"a": {"b": "c"}}, "10": {"a": "b"}}], "ok": {"a.b": [], "😀": {"a": {"b": "c"}}, "10": {"a": "b"}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"nav": "x", "home": [], "a": []}], "ok": {"nav": "x", "home": [], "a": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"title": null, "😀": null}], "ok": {"title": null, "😀": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"10": [], "home": true}], "ok": {"10": [], "home": true}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"😀": [], "title": {"a": "b"}}], "ok": {"😀": [], "title": {"a": "b"}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"10": null, "😀": ["a", 1], "title": {}}], "ok": {"10": null, "😀": ["a", 1], "title": {}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"😀": "x"}], "ok": {"😀": "x"}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"title": "x", "home": []}], "ok": {"title": "x", "home": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"ünï": [], "a": []}], "ok": {"ünï": [], "a": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"b": ["a", 1], "a": ["a", 1], "10": null}], "ok": {"b": ["a", 1], "a": ["a", 1], "10": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": {"a": {"b": "c"}}, "ünï": []}], "ok": {"a": {"a": {"b": "c"}}, "ünï": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"ünï": {"a": "b"}, "a": {"a": {"b": "c"}}, "title": true}], "ok": {"ünï": {"a": "b"}, "a": {"a": {"b": "c"}}, "title": true}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"nav": 0, "home": {"a": {"b": "c"}}}], "ok": {"nav": 0, "home": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"ünï": true, "a.b": {}}], "ok": {"ünï": true, "a.b": {}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"b": 0}], "ok": {"b": 0}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": {}, "title": 0}], "ok": {"a": {}, "title": 0}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"2": "x", "b": {}}], "ok": {"2": "x", "b": {}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"b": [], "nav": 0}], "ok": {"b": [], "nav": 0}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"nav": {"a": "b"}, "a": [], "b": {"a": {"b": "c"}}}], "ok": {"nav": {"a": "b"}, "a": [], "b": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"10": true, "a": {"a": {"b": "c"}}}], "ok": {"10": true, "a": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"home": "x"}], "ok": {"home": "x"}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"ünï": [], "a.b": {}}], "ok": {"ünï": [], "a.b": {}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"b": 0, "😀": true}], "ok": {"b": 0, "😀": true}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"nav": "x", "home": ["a", 1]}], "ok": {"nav": "x", "home": ["a", 1]}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"home": [], "10": true, "b": {"a": "b"}}], "ok": {"home": [], "10": true, "b": {"a": "b"}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a.b": true, "ünï": "x"}], "ok": {"a.b": true, "ünï": "x"}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"nav": true}], "ok": {"nav": true}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a.b": ["a", 1], "title": "x"}], "ok": {"a.b": ["a", 1], "title": "x"}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"ünï": ["a", 1], "home": true}], "ok": {"ünï": ["a", 1], "home": true}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"title": {}, "2": null, "10": []}], "ok": {"title": {}, "2": null, "10": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"nav": 0, "a.b": {"a": {"b": "c"}}}], "ok": {"nav": 0, "a.b": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": {}, "title": ["a", 1], "10": {"a": {"b": "c"}}}], "ok": {"a": {}, "title": ["a", 1], "10": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"title": {}, "2": {}, "10": null}], "ok": {"title": {}, "2": {}, "10": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"home": ["a", 1], "10": null}], "ok": {"home": ["a", 1], "10": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"nav": 0}], "ok": {"nav": 0}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"b": 0, "title": {"a": "b"}}], "ok": {"b": 0, "title": {"a": "b"}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"😀": "x", "title": {}, "a.b": "x"}], "ok": {"😀": "x", "title": {}, "a.b": "x"}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [null], "ok": null, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"nav": "x", "b": true, "10": true}], "ok": {"nav": "x", "b": true, "10": true}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"😀": {}, "nav": null, "a": {}}], "ok": {"😀": {}, "nav": null, "a": {}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"ünï": ["a", 1], "a": 0, "😀": {"a": {"b": "c"}}}], "ok": {"ünï": ["a", 1], "a": 0, "😀": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a.b": null, "ünï": true}], "ok": {"a.b": null, "ünï": true}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"ünï": null, "home": null, "nav": true}], "ok": {"ünï": null, "home": null, "nav": true}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"home": [], "a.b": "x", "10": {"a": {"b": "c"}}}], "ok": {"home": [], "a.b": "x", "10": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [0], "ok": 0, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"title": "x"}], "ok": {"title": "x"}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"b": {"a": "b"}}], "ok": {"b": {"a": "b"}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"10": ["a", 1]}], "ok": {"10": ["a", 1]}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"😀": null}], "ok": {"😀": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"b": ["a", 1], "😀": true}], "ok": {"b": ["a", 1], "😀": true}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"2": [], "nav": []}], "ok": {"2": [], "nav": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"b": {"a": "b"}, "2": 0, "a.b": "x"}], "ok": {"b": {"a": "b"}, "2": 0, "a.b": "x"}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": 0, "10": {"a": "b"}, "home": []}], "ok": {"a": 0, "10": {"a": "b"}, "home": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"home": true, "a.b": true, "2": {}}], "ok": {"home": true, "a.b": true, "2": {}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": [], "b": []}], "ok": {"a": [], "b": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"10": {"a": {"b": "c"}}, "2": 0}], "ok": {"10": {"a": {"b": "c"}}, "2": 0}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"10": {"a": {"b": "c"}}, "b": {"a": {"b": "c"}}}], "ok": {"10": {"a": {"b": "c"}}, "b": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": null, "10": null, "ünï": null}], "ok": {"a": null, "10": null, "ünï": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a.b": "x", "home": null}], "ok": {"a.b": "x", "home": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"home": [], "ünï": null}], "ok": {"home": [], "ünï": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"b": {"a": {"b": "c"}}, "nav": []}], "ok": {"b": {"a": {"b": "c"}}, "nav": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"b": {}}], "ok": {"b": {}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"title": []}], "ok": {"title": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"b": "x"}], "ok": {"b": "x"}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"10": true}], "ok": {"10": true}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"home": null}], "ok": {"home": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"10": null, "title": "x"}], "ok": {"10": null, "title": "x"}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"ünï": 0, "2": {"a": {"b": "c"}}}], "ok": {"ünï": 0, "2": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": {"a": "b"}, "😀": {"a": "b"}, "a.b": "x"}], "ok": {"a": {"a": "b"}, "😀": {"a": "b"}, "a.b": "x"}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": null, "a.b": 0}], "ok": {"a": null, "a.b": 0}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"b": null, "a.b": {}}], "ok": {"b": null, "a.b": {}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"title": ["a", 1], "ünï": {"a": {"b": "c"}}}], "ok": {"title": ["a", 1], "ünï": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": [], "ünï": null}], "ok": {"a": [], "ünï": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"10": {"a": {"b": "c"}}, "nav": true, "2": ["a", 1]}], "ok": {"10": {"a": {"b": "c"}}, "nav": true, "2": ["a", 1]}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"ünï": {}, "b": ["a", 1], "10": {}}], "ok": {"ünï": {}, "b": ["a", 1], "10": {}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"10": null, "a": {"a": {"b": "c"}}}], "ok": {"10": null, "a": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"b": {}, "a.b": 0}], "ok": {"b": {}, "a.b": 0}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"😀": {}, "10": 0}], "ok": {"😀": {}, "10": 0}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"😀": {}, "title": {}}], "ok": {"😀": {}, "title": {}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"b": {"a": {"b": "c"}}}], "ok": {"b": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"title": {"a": {"b": "c"}}, "2": {}}], "ok": {"title": {"a": {"b": "c"}}, "2": {}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"2": {"a": "b"}, "10": ["a", 1]}], "ok": {"2": {"a": "b"}, "10": ["a", 1]}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"2": null}], "ok": {"2": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [["a", 1]], "ok": ["a", 1], "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"nav": "x"}], "ok": {"nav": "x"}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": [], "nav": {"a": "b"}}], "ok": {"a": [], "nav": {"a": "b"}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": null}], "ok": {"a": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"b": "x", "😀": {}, "title": {"a": "b"}}], "ok": {"b": "x", "😀": {}, "title": {"a": "b"}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"b": true}], "ok": {"b": true}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"title": {"a": {"b": "c"}}, "a.b": {"a": {"b": "c"}}, "ünï": true}], "ok": {"title": {"a": {"b": "c"}}, "a.b": {"a": {"b": "c"}}, "ünï": true}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": {"a": {"b": "c"}}, "b": null}], "ok": {"a": {"a": {"b": "c"}}, "b": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"title": null, "nav": 0, "10": {"a": "b"}}], "ok": {"title": null, "nav": 0, "10": {"a": "b"}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"nav": "x", "a": {"a": "b"}, "a.b": null}], "ok": {"nav": "x", "a": {"a": "b"}, "a.b": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"2": {}, "nav": [], "a": null}], "ok": {"2": {}, "nav": [], "a": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"ünï": null, "10": ["a", 1]}], "ok": {"ünï": null, "10": ["a", 1]}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"home": "x", "a.b": null}], "ok": {"home": "x", "a.b": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"home": {"a": "b"}}], "ok": {"home": {"a": "b"}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"home": 0, "a.b": ["a", 1], "ünï": {"a": {"b": "c"}}}], "ok": {"home": 0, "a.b": ["a", 1], "ünï": {"a": {"b": "c"}}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": {"a": "b"}, "home": {"a": "b"}}], "ok": {"a": {"a": "b"}, "home": {"a": "b"}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"ünï": {"a": {"b": "c"}}, "2": ["a", 1]}], "ok": {"ünï": {"a": {"b": "c"}}, "2": ["a", 1]}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"2": 0, "nav": true, "ünï": {"a": "b"}}], "ok": {"2": 0, "nav": true, "ünï": {"a": "b"}}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a.b": null}], "ok": {"a.b": null}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a": true}], "ok": {"a": true}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"2": [], "b": []}], "ok": {"2": [], "b": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"a.b": {}, "title": []}], "ok": {"a.b": {}, "title": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"home": true, "b": []}], "ok": {"home": true, "b": []}, "post": true}
+{"fn": "backfill_reasoning_content", "args": [{"nav": "x", "a.b": "x", "b": {"a": {"b": "c"}}}], "ok": {"nav": "x", "a.b": "x", "b": {"a": {"b": "c"}}}, "post": true}
