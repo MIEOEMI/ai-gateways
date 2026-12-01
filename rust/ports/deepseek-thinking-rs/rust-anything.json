@@ -1,0 +1,87 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "deepseek_thinking.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "deepseek-thinking-rs",
+  "exports": [
+    {
+      "name": "is_deepseek_model",
+      "file": "deepseek_thinking.py",
+      "line": 11,
+      "params": [
+        {
+          "name": "model",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "inject_thinking",
+      "file": "deepseek_thinking.py",
+      "line": 18,
+      "params": [
+        {
+          "name": "body",
+          "ts_type": "Record<string, unknown>",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "mutates": [
+        "body"
+      ]
+    },
+    {
+      "name": "is_thinking_enabled",
+      "file": "deepseek_thinking.py",
+      "line": 65,
+      "params": [
+        {
+          "name": "body",
+          "ts_type": "Record<string, unknown>",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "backfill_reasoning_content",
+      "file": "deepseek_thinking.py",
+      "line": 91,
+      "params": [
+        {
+          "name": "body",
+          "ts_type": "Record<string, unknown>",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}
